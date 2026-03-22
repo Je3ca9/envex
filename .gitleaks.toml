@@ -1,0 +1,12 @@
+# Gitleaks configuration
+# https://github.com/gitleaks/gitleaks
+#
+# The files below contain intentionally fake secrets used for testing
+# a secret detection tool. All values are synthetic and not valid.
+
+[allowlist]
+  paths = [
+    '''tests/demo\.sh''',
+    '''tests/integration_tests\.rs''',
+    '''src/detect\.rs''',
+  ]
